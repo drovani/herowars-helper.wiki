@@ -1,0 +1,1 @@
+# Detailed descriptions of key entities and relationships
